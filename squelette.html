@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <!-- Encodage des caractères -->
+    <meta charset="UTF-8">
+
+    <!-- Titre du site -->
+    <title>Mon site web</title>
+
+    <!-- Responsive (mobile / tablette) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Lien vers le CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Lien vers le JS (defer = exécuté après le HTML) -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header id="header">
+        <div class="header-container">
+
+            <!-- Logo / Titre -->
+            <h1 class="logo">Mon Site</h1>
+
+            <!-- Menu principal -->
+            <nav id="menu-principal">
+                <a href="#accueil">Accueil</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- ================= MAIN ================= -->
+    <main id="main-content">
+
+        <!-- Section Accueil -->
+        <section id="accueil">
+            <h2>Accueil</h2>
+            <p>Contenu de la page d’accueil.</p>
+        </section>
+
+        <!-- Section dynamique -->
+        <section id="section-dynamique">
+            <h2>Section dynamique</h2>
+
+            <!-- Conteneur pour les éléments générés en JS -->
+            <div id="container">
+                <!-- Contenu injecté en JavaScript -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer id="footer">
+        <p>© 2025 - Mon site web</p>
+    </footer>
+
+    <!-- ================= TEMPLATE ================= -->
+    <!-- Modèle HTML cloné en JavaScript -->
+    <template id="item-template">
+        <div class="item">
+            <h3 class="item-title"></h3>
+            <p class="item-description"></p>
+        </div>
+    </template>
+
+</body>
+</html>
